@@ -159,6 +159,8 @@ public class SystemManager : MonoBehaviour
             }
         }
     }
+    
+
 
     public void ChangeScene(int sceneIndex)
     {
