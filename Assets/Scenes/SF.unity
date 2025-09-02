@@ -739,6 +739,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e06788ba3e7781f42830b22a226a58b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _comfyUIWorkflow_API: sf_workflow_0526_fin.json
+  _comfy_man: sf_man_data.png
+  _comfy_woman: sf_woman_data.png
+  serverAddress: 127.0.0.1:8000
   sceneObjects:
   - {fileID: 1897580341}
   - {fileID: 458856093}
@@ -818,7 +822,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 33c0cb3d3af233946876a34de5a766bc, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cf91e92a6ee659949847d6801f1380dc, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1490,10 +1494,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 2160, y: 3840}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -2083,7 +2087,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 97600c1faca5b314eb6575ee88a2855b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: fc24d6ec15fb56b41b57c04b34c7ff29, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
