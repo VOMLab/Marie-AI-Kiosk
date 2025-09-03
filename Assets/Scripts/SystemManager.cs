@@ -17,6 +17,8 @@ using System.Drawing;
 using System.Drawing.Printing;
 using System.Drawing.Drawing2D;
 
+using TMPro;
+
 
 public class SystemManager : MonoBehaviour
 {
@@ -61,6 +63,9 @@ public class SystemManager : MonoBehaviour
     public RawImage foregroundPrintUIRawImage;
     public int printOutputWidth = 400;
     public int printOutputHeight = 600;
+
+    [Header("마지막 페이지 카운트다운 텍스트")]
+    [SerializeField] private TextMeshProUGUI _countDownText;
 
     #region Unity 이벤트 메서드
 
@@ -189,9 +194,13 @@ public class SystemManager : MonoBehaviour
         }
     }
 
-    IEnumerator WaitForResetScene(float seconds)
-    {
-        yield return new WaitForSeconds(seconds);
+    IEnumerator WaitForResetScene(int seconds)
+    {       
+        for(int i = seconds; i > 0; i--) {
+            _countDownText.text = i.ToString();
+            yield return new WaitForSeconds(1.0f);
+        }
+
         ResetScene();
     }
 
