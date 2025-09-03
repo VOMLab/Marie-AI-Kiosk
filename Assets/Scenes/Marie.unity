@@ -154,8 +154,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 100}
-  m_SizeDelta: {x: 800, y: 1200}
+  m_AnchoredPosition: {x: 0, y: 102}
+  m_SizeDelta: {x: 892, y: 1291.2}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &149143632
 MonoBehaviour:
@@ -215,6 +215,7 @@ GameObject:
   - component: {fileID: 330585546}
   - component: {fileID: 330585545}
   - component: {fileID: 330585544}
+  - component: {fileID: 330585547}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -296,6 +297,50 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &330585547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330585543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_Version: 2
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
 --- !u!1 &338299497
 GameObject:
   m_ObjectHideFlags: 0
@@ -781,7 +826,7 @@ MonoBehaviour:
   foregroundPrintUIRawImage: {fileID: 149143632}
   printOutputWidth: 1200
   printOutputHeight: 1800
-  _countDownText: {fileID: 0}
+  _countDownText: {fileID: 481814281}
 --- !u!82 &484285528
 AudioSource:
   m_ObjectHideFlags: 0
@@ -892,7 +937,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _buttonClickSound: {fileID: 8300000, guid: 22cd6961ddfd9b943a1cb1f4485469df, type: 3}
-  _countDownSound: {fileID: 8300000, guid: f588d64be00f8fa43bff3922ce54c7f6, type: 3}
+  _countDownSound: {fileID: 8300000, guid: 50194a96b8b3fc348a1666b16ae22bf2, type: 3}
   _cameraShutterSound: {fileID: 8300000, guid: d6dc84d0abd1c5a43bc025758d45d6a5, type: 3}
 --- !u!1 &496073542
 GameObject:
@@ -1155,13 +1200,13 @@ MonoBehaviour:
   m_GradationReverse: 0
   m_AllowToModifyMeshShape: 1
   m_EdgeMode: 2
-  m_EdgeWidth: 0.15
+  m_EdgeWidth: 0.01
   m_EdgeColorFilter: 4
   m_EdgeColor: {r: 1, g: 1, b: 1, a: 1}
   m_EdgeColorGlow: 1
-  m_EdgeShinyRate: 0.576
-  m_EdgeShinyWidth: 0.212
-  m_EdgeShinyAutoPlaySpeed: 0.83
+  m_EdgeShinyRate: 0.503
+  m_EdgeShinyWidth: 0.45
+  m_EdgeShinyAutoPlaySpeed: 0.3
   m_PatternArea: 1
   m_DetailFilter: 0
   m_DetailIntensity: 1
@@ -1545,9 +1590,9 @@ MonoBehaviour:
   m_EdgeColorFilter: 4
   m_EdgeColor: {r: 1, g: 1, b: 1, a: 1}
   m_EdgeColorGlow: 1
-  m_EdgeShinyRate: 0.576
-  m_EdgeShinyWidth: 0.212
-  m_EdgeShinyAutoPlaySpeed: 0.83
+  m_EdgeShinyRate: 0.503
+  m_EdgeShinyWidth: 0.037
+  m_EdgeShinyAutoPlaySpeed: 0.4
   m_PatternArea: 1
   m_DetailFilter: 0
   m_DetailIntensity: 1
@@ -2062,9 +2107,9 @@ MonoBehaviour:
   m_EdgeColorFilter: 4
   m_EdgeColor: {r: 1, g: 1, b: 1, a: 1}
   m_EdgeColorGlow: 1
-  m_EdgeShinyRate: 0.576
-  m_EdgeShinyWidth: 0.212
-  m_EdgeShinyAutoPlaySpeed: 0.83
+  m_EdgeShinyRate: 0.503
+  m_EdgeShinyWidth: 0.037
+  m_EdgeShinyAutoPlaySpeed: 0.4
   m_PatternArea: 1
   m_DetailFilter: 0
   m_DetailIntensity: 1
@@ -3403,13 +3448,13 @@ MonoBehaviour:
   m_GradationReverse: 0
   m_AllowToModifyMeshShape: 1
   m_EdgeMode: 2
-  m_EdgeWidth: 0.15
+  m_EdgeWidth: 0.01
   m_EdgeColorFilter: 4
   m_EdgeColor: {r: 1, g: 1, b: 1, a: 1}
   m_EdgeColorGlow: 1
-  m_EdgeShinyRate: 0.576
-  m_EdgeShinyWidth: 0.212
-  m_EdgeShinyAutoPlaySpeed: 0.83
+  m_EdgeShinyRate: 0.503
+  m_EdgeShinyWidth: 0.45
+  m_EdgeShinyAutoPlaySpeed: 0.3
   m_PatternArea: 1
   m_DetailFilter: 0
   m_DetailIntensity: 1
@@ -3481,7 +3526,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: c7f39e3675efc1d4b9835c6a1d46eea6, type: 3}
+  m_Texture: {fileID: 2800000, guid: 7c43168534bc3b748932620568bc7379, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0

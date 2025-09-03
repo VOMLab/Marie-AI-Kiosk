@@ -83,14 +83,31 @@ public class WebcamController : MonoBehaviour
     }
 
     IEnumerator CaptureImage(int seconds) {
-        for(int i = seconds; i > 0; i--) {
-            countDownText.text = i.ToString();
+        float countdownTimer = (float)seconds;
+        int lastDisplayedSecond = seconds + 1;
 
-            if(_audioManager != null)
+        while (countdownTimer > 0)
+        {
+            countdownTimer -= Time.deltaTime;
+            int currentSecond = Mathf.CeilToInt(countdownTimer);
+
+            // 초 단위가 변경될 때만 텍스트 업데이트 및 사운드 재생
+            if (currentSecond < lastDisplayedSecond)
             {
-                _audioManager.PlayCountDownSound();
+                lastDisplayedSecond = currentSecond;
+
+                if (currentSecond > 0)
+                {
+                    countDownText.text = currentSecond.ToString();
+                    //Debug.Log($"카운트다운: {currentSecond}");
+
+                    if (currentSecond <= 3 && _audioManager != null)
+                    {
+                        _audioManager.PlayCountDownSound();
+                    }
+                }
             }
-            yield return new WaitForSeconds(1.0f);
+            yield return null; // 다음 프레임까지 대기
         }
 
         Debug.Log("촬영 완료");

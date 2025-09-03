@@ -966,7 +966,6 @@ public class SystemManager : MonoBehaviour
                 Debug.LogWarning("PMM_Auto: High 해상도 옵션을 찾지 못해 300x300 DPI로 설정합니다.");
             }
 
-
             pd.PrintPage += (sender, e) =>
             {
                 try

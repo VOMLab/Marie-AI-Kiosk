@@ -27,8 +27,9 @@ public class InitialSceneHandler : MonoBehaviour
     {
         _blinkTween?.Kill();
 
-        var startAlpha = _bgText.color.a;
-        _bgText.color = new Color(_bgText.color.r, _bgText.color.g, _bgText.color.b, startAlpha - 0.1f);
+        Color initColor = _bgText.color;
+        initColor.a = 1f;
+        _bgText.color = initColor;
 
         _blinkTween = _bgText.DOFade(0f, 1f).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
     }
